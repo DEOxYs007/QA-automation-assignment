@@ -66,4 +66,4 @@ Exploration with `problem_user` confirmed that all six product cards display the
 
 ## AI assistance
 
-OpenAI Codex helped prepare the initial framework, tests, and documentation, and helped run the checks. I am learning how the project works and will review the code before submitting it.
+OpenAI Codex assisted with the initial framework, tests, documentation, and test runs. I ran the login and cart/checkout tests myself and studied how those checks work. I am continuing to review the remaining code so I can explain the full project.
